@@ -1,0 +1,17 @@
+        h1 {
+            color: rgb(116, 30, 30);
+            font-style: oblique;
+        }
+
+        #para1 { 
+            font-size:20px;
+            color: rgb(192, 190, 82);
+            background-color: rgb(2, 4, 14);
+            border: 5px solid rgb(176, 192, 82);
+        }
+        .commonpara {
+            font-size:20px;
+            color: rgb(192, 190, 82);
+            background-color: rgb(2, 4, 14);
+            border: 5px solid rgb(27, 126, 68);
+        }
